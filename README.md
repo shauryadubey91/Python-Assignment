@@ -2,7 +2,7 @@
 
 ## Student Information
 - Name: SAURYA DUBEY
-- Roll Number: RU-25-11318
+- ERP: RU-25-11318
 - Branch: CSE (AI & ML)
 - College: Rungta International Skills Univercity
 
